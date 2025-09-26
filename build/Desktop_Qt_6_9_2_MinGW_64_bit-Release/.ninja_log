@@ -1,0 +1,19 @@
+# ninja log v6
+5	731	7805365298370206	untitled_autogen/timestamp	b459680f01db53b4
+5	731	7805365298370206	untitled_autogen/mocs_compilation.cpp	b459680f01db53b4
+5	731	7805365298370206	C:/Users/novos/Documents/untitled/build/Desktop_Qt_6_9_2_MinGW_64_bit-Release/untitled_autogen/timestamp	b459680f01db53b4
+5	731	7805365298370206	C:/Users/novos/Documents/untitled/build/Desktop_Qt_6_9_2_MinGW_64_bit-Release/untitled_autogen/mocs_compilation.cpp	b459680f01db53b4
+740	3382	7805365299371000	CMakeFiles/untitled.dir/main.cpp.obj	b9fd825050559d45
+743	3751	7805365299406142	CMakeFiles/untitled.dir/mainwindow.cpp.obj	e5bdea4b3928ee3d
+748	3775	7805365299456178	CMakeFiles/untitled.dir/lagrangeinterpolation.cpp.obj	a69842335c4efb8d
+737	9018	7805365299351070	CMakeFiles/untitled.dir/untitled_autogen/mocs_compilation.cpp.obj	a794344995471e
+745	24550	7805365299426154	CMakeFiles/untitled.dir/qcustomplot.cpp.obj	c564ef8e52cb0fd6
+55	993	7805366403099502	untitled_autogen/timestamp	b459680f01db53b4
+55	993	7805366403099502	untitled_autogen/mocs_compilation.cpp	b459680f01db53b4
+55	993	7805366403099502	C:/Users/novos/Documents/untitled/build/Desktop_Qt_6_9_2_MinGW_64_bit-Release/untitled_autogen/timestamp	b459680f01db53b4
+55	993	7805366403099502	C:/Users/novos/Documents/untitled/build/Desktop_Qt_6_9_2_MinGW_64_bit-Release/untitled_autogen/mocs_compilation.cpp	b459680f01db53b4
+998	4025	7805366404204243	CMakeFiles/untitled.dir/main.cpp.obj	b9fd825050559d45
+1002	4349	7805366404244170	CMakeFiles/untitled.dir/mainwindow.cpp.obj	e5bdea4b3928ee3d
+1006	4489	7805366404284176	CMakeFiles/untitled.dir/lagrangeinterpolation.cpp.obj	a69842335c4efb8d
+994	9267	7805366404164101	CMakeFiles/untitled.dir/untitled_autogen/mocs_compilation.cpp.obj	a794344995471e
+9268	9758	7805366486902129	untitled.exe	fde50ed89aa06e58
